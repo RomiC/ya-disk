@@ -33,7 +33,7 @@
     "follow-redirects": "1.16.3",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
-    "oxfmt": "0.75.0",
+    "oxfmt": "0.80.0",
     "oxlint": "1.90.0"
   },
   "bugs": {
