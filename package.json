@@ -18,7 +18,6 @@
     "node": ">= 22.0.0"
   },
   "devDependencies": {
-    "c8": "12.0.0",
     "follow-redirects": "1.16.3",
     "husky": "9.1.7",
     "lint-staged": "17.6.3",
@@ -42,7 +41,7 @@
     "format:check": "oxfmt -c oxfmt.config.mjs --check",
     "test": "node --test tests/*.spec.js",
     "test:watch": "node --watch --test tests/*.spec.js",
-    "test:coverage": "c8 --all --include='lib/*.js' --include='index.js' --exclude='lib/constants.js' --reporter=text --reporter=lcov --reporter=clover node --test tests/*.spec.js",
+    "test:coverage": "node -e \"import('node:fs').then(({mkdirSync})=>mkdirSync('coverage',{recursive:true}))\" && node --test --experimental-test-coverage --test-coverage-include=\"lib/*.js\" --test-coverage-include=\"index.js\" --test-coverage-exclude=\"lib/constants.js\" --test-reporter=spec --test-reporter=lcov --test-reporter-destination=stdout --test-reporter-destination=coverage/lcov.info tests/*.spec.js",
     "prepare": "husky install"
   },
   "keywords": [
