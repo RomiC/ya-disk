@@ -31,7 +31,7 @@
     "esbuild": "0.28.2",
     "follow-redirects": "1.16.3",
     "husky": "9.1.7",
-    "lint-staged": "17.6.3",
+    "lint-staged": "17.7.1",
     "oxfmt": "0.85.0",
     "oxlint": "1.95.0"
   },
